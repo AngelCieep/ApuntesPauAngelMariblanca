@@ -2,27 +2,6 @@
 
 ## Ejercicios - Fuerzas sobre conductores y espiras
 
-### E-3
-*Cuestión · Sept94*
-
-![[e003.png]]
-
-*Sin solución en el PDF.*
-
-### E-12
-*Cuestión · Sept96*
-
-![[e012.png]]
-
-*Sin solución en el PDF.*
-
-### E-21
-*Cuestión · Jun99*
-
-![[e021.png]]
-
-*Sin solución en el PDF.*
-
 ### E-84
 *Cuestión · Jul 14*
 
@@ -30,3 +9,20 @@
 
 > [!success]- Solución
 > ![[e084-sol.png]]
+
+## Sin solución
+
+### E-3
+*Cuestión · Sept94*
+
+![[e003.png]]
+
+### E-12
+*Cuestión · Sept96*
+
+![[e012.png]]
+
+### E-21
+*Cuestión · Jun99*
+
+![[e021.png]]

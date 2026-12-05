@@ -2,13 +2,6 @@
 
 ## Ejercicios - Campo magnético y fuerza sobre cargas
 
-### E-13
-*Cuestión · Jun97*
-
-![[e013.png]]
-
-*Sin solución en el PDF.*
-
 ### E-16
 *Cuestión · Sept97*
 
@@ -17,34 +10,6 @@
 > [!success]- Solución
 > ![[e016-sol.png]]
 
-### E-28
-*Cuestión · Sept00*
-
-![[e028.png]]
-
-*Sin solución en el PDF.*
-
-### E-29
-*Cuestión · Jun01*
-
-![[e029.png]]
-
-*Sin solución en el PDF.*
-
-### E-35
-*Cuestión · Sept02*
-
-![[e035.png]]
-
-*Sin solución en el PDF.*
-
-### E-40
-*Cuestión · Jun 2004*
-
-![[e040.png]]
-
-*Sin solución en el PDF.*
-
 ### E-43
 *Cuestión · Sept 2004*
 
@@ -52,13 +17,6 @@
 
 > [!success]- Solución
 > ![[e043-sol.png]]
-
-### E-53
-*Cuestión · Jun 2007*
-
-![[e053.png]]
-
-*Sin solución en el PDF.*
 
 ### E-58
 *Cuestión · Sept 2008*
@@ -76,13 +34,6 @@
 > [!success]- Solución
 > ![[e060-sol.png]]
 
-### E-62
-*Cuestión · Sept 2009*
-
-![[e062.png]]
-
-*Sin solución en el PDF.*
-
 ### E-73
 *Cuestión · Jun 2012*
 
@@ -98,13 +49,6 @@
 
 > [!success]- Solución
 > ![[e074-sol.png]]
-
-### E-89
-*Cuestión · Jun 16*
-
-![[e089.png]]
-
-*Sin solución en el PDF.*
 
 ### E-91
 *Cuestión · Jul 16*
@@ -153,13 +97,6 @@
 
 > [!success]- Solución
 > ![[e004-sol.png]]
-
-### E-11
-*Problema · Sept96*
-
-![[e011.png]]
-
-*Sin solución en el PDF.*
 
 ### E-18
 *Problema · Jun98*
@@ -240,3 +177,50 @@
 
 > [!success]- Solución
 > ![[e124-sol.png]]
+
+## Sin solución
+
+### E-13
+*Cuestión · Jun97*
+
+![[e013.png]]
+
+### E-28
+*Cuestión · Sept00*
+
+![[e028.png]]
+
+### E-29
+*Cuestión · Jun01*
+
+![[e029.png]]
+
+### E-35
+*Cuestión · Sept02*
+
+![[e035.png]]
+
+### E-40
+*Cuestión · Jun 2004*
+
+![[e040.png]]
+
+### E-53
+*Cuestión · Jun 2007*
+
+![[e053.png]]
+
+### E-62
+*Cuestión · Sept 2009*
+
+![[e062.png]]
+
+### E-89
+*Cuestión · Jun 16*
+
+![[e089.png]]
+
+### E-11
+*Problema · Sept96*
+
+![[e011.png]]

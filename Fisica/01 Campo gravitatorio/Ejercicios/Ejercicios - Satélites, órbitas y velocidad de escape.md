@@ -10,13 +10,6 @@
 > [!success]- Solución
 > ![[g002-sol.png]]
 
-### G-7
-*Cuestión · Sept95*
-
-![[g007.png]]
-
-*Sin solución en el PDF.*
-
 ### G-16
 *Cuestión · Sept97*
 
@@ -33,13 +26,6 @@
 > [!success]- Solución
 > ![[g020-sol.png]]
 
-### G-29
-*Cuestión · Jun01*
-
-![[g029.png]]
-
-*Sin solución en el PDF.*
-
 ### G-31
 *Cuestión · Sept01*
 
@@ -47,20 +33,6 @@
 
 > [!success]- Solución
 > ![[g031-sol.png]]
-
-### G-34
-*Cuestión · Sept02*
-
-![[g034.png]]
-
-*Sin solución en el PDF.*
-
-### G-35
-*Cuestión · Sept02*
-
-![[g035.png]]
-
-*Sin solución en el PDF.*
 
 ### G-36
 *Cuestión · Jun 2003*
@@ -174,13 +146,6 @@
 > [!success]- Solución
 > ![[g095-sol.png]]
 
-### G-101
-*Cuestión · Jul 2019*
-
-![[g101.png]]
-
-*Sin solución en el PDF.*
-
 ### G-111
 *Cuestión · Jun 2022*
 
@@ -252,13 +217,6 @@
 
 > [!success]- Solución
 > ![[g026-sol.png]]
-
-### G-33
-*Problema · Jun02*
-
-![[g033.png]]
-
-*Sin solución en el PDF.*
 
 ### G-40
 *Problema · Jun 2004*
@@ -411,3 +369,35 @@
 
 > [!success]- Solución
 > ![[g114-sol.png]]
+
+## Sin solución
+
+### G-7
+*Cuestión · Sept95*
+
+![[g007.png]]
+
+### G-29
+*Cuestión · Jun01*
+
+![[g029.png]]
+
+### G-34
+*Cuestión · Sept02*
+
+![[g034.png]]
+
+### G-35
+*Cuestión · Sept02*
+
+![[g035.png]]
+
+### G-101
+*Cuestión · Jul 2019*
+
+![[g101.png]]
+
+### G-33
+*Problema · Jun02*
+
+![[g033.png]]

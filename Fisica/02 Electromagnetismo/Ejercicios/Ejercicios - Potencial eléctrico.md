@@ -2,20 +2,6 @@
 
 ## Ejercicios - Potencial eléctrico
 
-### E-15
-*Cuestión · Sept97*
-
-![[e015.png]]
-
-*Sin solución en el PDF.*
-
-### E-32
-*Cuestión · Jun02*
-
-![[e032.png]]
-
-*Sin solución en el PDF.*
-
 ### E-41
 *Cuestión · Jun 2004*
 
@@ -32,20 +18,6 @@
 > [!success]- Solución
 > ![[e042-sol.png]]
 
-### E-48
-*Cuestión · Jun 2006*
-
-![[e048.png]]
-
-*Sin solución en el PDF.*
-
-### E-52
-*Cuestión · Jun 2007*
-
-![[e052.png]]
-
-*Sin solución en el PDF.*
-
 ### E-59
 *Cuestión · Sept 2008*
 
@@ -61,13 +33,6 @@
 
 > [!success]- Solución
 > ![[e065-sol.png]]
-
-### E-71
-*Cuestión · Sept 2011*
-
-![[e071.png]]
-
-*Sin solución en el PDF.*
 
 ### E-101
 *Cuestión · Jun 19*
@@ -140,3 +105,30 @@
 
 > [!success]- Solución
 > ![[e064-sol.png]]
+
+## Sin solución
+
+### E-15
+*Cuestión · Sept97*
+
+![[e015.png]]
+
+### E-32
+*Cuestión · Jun02*
+
+![[e032.png]]
+
+### E-48
+*Cuestión · Jun 2006*
+
+![[e048.png]]
+
+### E-52
+*Cuestión · Jun 2007*
+
+![[e052.png]]
+
+### E-71
+*Cuestión · Sept 2011*
+
+![[e071.png]]

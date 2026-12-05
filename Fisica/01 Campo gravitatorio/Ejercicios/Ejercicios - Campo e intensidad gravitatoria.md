@@ -18,20 +18,6 @@
 > [!success]- Solución
 > ![[g037-sol.png]]
 
-### G-39
-*Cuestión · Sept 2003*
-
-![[g039.png]]
-
-*Sin solución en el PDF.*
-
-### G-62
-*Cuestión · Sept 2009*
-
-![[g062.png]]
-
-*Sin solución en el PDF.*
-
 ### G-70
 *Cuestión · Sept 2011*
 
@@ -143,3 +129,15 @@
 
 > [!success]- Solución
 > ![[g102-sol.png]]
+
+## Sin solución
+
+### G-39
+*Cuestión · Sept 2003*
+
+![[g039.png]]
+
+### G-62
+*Cuestión · Sept 2009*
+
+![[g062.png]]

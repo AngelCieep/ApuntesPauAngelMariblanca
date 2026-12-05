@@ -257,6 +257,434 @@ $$r_i<r_f\ \rightarrow\ \frac{1}{r_i}>\frac{1}{r_f}\ \rightarrow\ \frac{1}{r_i}-
 
 es decir, se trata de un trabajo positivo. El proceso requiere del consumo de energía ya que en realidad se trata de un “lanzamiento hacia arriba”.
 
+<div class="pb"></div>
+
+## Deducciones de las fórmulas (paso a paso)
+
+### Fuerza centrípeta y velocidad orbital
+
+<div class="cg">
+
+**Glosario: fórmulas de partida**
+
+<div class="gl">
+
+<div class="gi">
+
+<span class="gl-l">A</span> $\textcolor{#0a7a3b}{F_g=\frac{GMm}{r^2}}$ <span class="t">ley de gravitación</span> <span class="gs">se usa en: paso 1</span>
+
+</div>
+
+<div class="gi">
+
+<span class="gl-l">B</span> $\textcolor{#0a7a3b}{F_c=m\,\frac{v^2}{r}}$ <span class="t">fuerza centrípeta (MCU)</span> <span class="gs">se usa en: paso 1</span>
+
+</div>
+
+<div class="gi">
+
+<span class="gl-l">C</span> $\textcolor{#0a7a3b}{v=\frac{2\pi r}{T}}$ <span class="t">velocidad = espacio / tiempo en una vuelta</span> <span class="gs">se usa en: paso 4</span>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="leg"><span class="lg">verde</span> fórmula de partida (con su letra) · <span class="lr">rojo</span> lo que se sustituye o se cancela · <span class="lb">azul</span> resultado</div>
+
+<div class="cm">
+
+<div class="pn w">
+
+<span class="n">1</span>
+
+<div class="row">
+
+<div class="sk">
+
+![[pizarra-orbita.png|170]]
+
+</div>
+
+<div class="rt">
+
+<div class="why">
+
+El satélite describe una órbita circular. La única fuerza es la gravitatoria y apunta al centro, así que **hace de fuerza centrípeta**: $F_g=F_c$.
+
+</div>
+
+$$\underbrace{\frac{GMm}{r^{2}}}_{\textcolor{#0a7a3b}{(A)\ F_g}}=\underbrace{m\,\frac{v^{2}}{r}}_{\textcolor{#0a7a3b}{(B)\ F_c}}$$
+
+</div>
+
+</div>
+
+</div>
+
+<div class="pn">
+
+<span class="n">2</span>
+
+<div class="why">
+
+La masa $m$ del satélite está en los dos miembros y se cancela: **la velocidad orbital no depende de $m$**. Una $r$ también se cancela.
+
+</div>
+
+$$\frac{GM\,\textcolor{#b91c1c}{\cancel{m}}}{r^{\textcolor{#b91c1c}{\cancel{2}}}}=\,\textcolor{#b91c1c}{\cancel{m}}\,\frac{v^{2}}{\textcolor{#b91c1c}{\cancel{r}}}$$
+
+$$\frac{GM}{r}=v^{2}$$
+
+</div>
+
+<div class="pn">
+
+<span class="n">3</span>
+
+<div class="why">
+
+Raíz cuadrada en los dos miembros. La velocidad solo depende del astro ($M$) y del radio de la órbita.
+
+</div>
+
+$$\textcolor{#1d4ed8}{\boxed{v_{orb}=\sqrt{\frac{GM}{r}}}}$$
+
+</div>
+
+<div class="pn">
+
+<span class="n">4</span>
+
+<div class="why">
+
+Para llegar a Kepler, en $\dfrac{GM}{r}=v^2$ **sustituimos** $v$ por (C): la velocidad es el perímetro de la órbita partido por el tiempo que tarda en recorrerlo (un periodo).
+
+</div>
+
+$$\frac{GM}{r}=\Big(\textcolor{#b91c1c}{\tfrac{2\pi r}{T}}\Big)^{2}$$
+
+</div>
+
+<div class="pn">
+
+<span class="n">5</span>
+
+<div class="why">
+
+Elevamos al cuadrado: el exponente afecta al numerador **y** al denominador.
+
+</div>
+
+$$\frac{GM}{r}=\frac{4\pi^{2}r^{2}}{T^{2}}$$
+
+</div>
+
+<div class="pn w">
+
+<span class="n">6</span>
+
+<div class="why">
+
+Dejamos a un lado lo que depende de la órbita ($r$, $T$) y al otro las constantes: multiplicamos por $r$ y dividimos por $4\pi^2$. Como el primer miembro es igual para **todos** los satélites del mismo astro, el cociente $r^3/T^2$ es el mismo.
+
+</div>
+
+$$\xrightarrow{\ \times r\ ,\ \div 4\pi^{2}\ }\quad \textcolor{#1d4ed8}{\boxed{\frac{GM}{4\pi^{2}}=\frac{r^{3}}{T^{2}}}}$$
+
+$$\frac{r_1^{3}}{T_1^{2}}=\frac{r_2^{3}}{T_2^{2}}\qquad \textcolor{#0a7a3b}{\text{(3.ª ley de Kepler)}}$$
+
+</div>
+
+</div>
+
+<div class="pb"></div>
+
+### Velocidad de escape
+
+<div class="cg">
+
+**Glosario: fórmulas de partida**
+
+<div class="gl">
+
+<div class="gi">
+
+<span class="gl-l">A</span> $\textcolor{#0a7a3b}{E_M=E_c+E_p}$ <span class="t">energía mecánica</span> <span class="gs">se usa en: paso 2</span>
+
+</div>
+
+<div class="gi">
+
+<span class="gl-l">B</span> $\textcolor{#0a7a3b}{E_c=\tfrac12\,m\,v^2}$ <span class="t">energía cinética</span> <span class="gs">se usa en: paso 3</span>
+
+</div>
+
+<div class="gi">
+
+<span class="gl-l">C</span> $\textcolor{#0a7a3b}{E_p=-\frac{GMm}{r}}$ <span class="t">energía potencial gravitatoria</span> <span class="gs">se usa en: paso 3</span>
+
+</div>
+
+<div class="gi">
+
+<span class="gl-l">D</span> $\textcolor{#0a7a3b}{E_{M_0}=E_{M_f}}$ <span class="t">conservación de $E_M$ (fuerza conservativa)</span> <span class="gs">se usa en: paso 1</span>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="leg"><span class="lg">verde</span> fórmula de partida (con su letra) · <span class="lr">rojo</span> lo que se sustituye o se cancela · <span class="lb">azul</span> resultado</div>
+
+<div class="cm">
+
+<div class="pn w">
+
+<span class="n">1</span>
+
+<div class="row">
+
+<div class="sk">
+
+![[pizarra-escape.png|170]]
+
+</div>
+
+<div class="rt">
+
+<div class="why">
+
+**Escapar** es llegar al infinito ($r_f=\infty$). La velocidad **mínima** es la que lo deja justo parado allí ($v_f=0$). Solo actúa la gravedad, que es conservativa: $E_M$ se conserva.
+
+</div>
+
+$$\underbrace{E_{M_0}=E_{M_f}}_{\textcolor{#0a7a3b}{(D)}}$$
+
+</div>
+
+</div>
+
+</div>
+
+<div class="pn w">
+
+<span class="n">2</span>
+
+<div class="why">
+
+Escribimos cada $E_M$ como suma de cinética y potencial.
+
+</div>
+
+$$\underbrace{E_{c_0}+E_{p_0}=E_{c_f}+E_{p_f}}_{\textcolor{#0a7a3b}{(A)}}$$
+
+</div>
+
+<div class="pn w">
+
+<span class="n">3</span>
+
+<div class="why">
+
+**Sustituimos** (B) y (C) en cada término. La $m$ aparece en todos y se cancela.
+
+</div>
+
+$$\tfrac12\,\textcolor{#b91c1c}{\cancel{m}}\,v_0^{2}-\frac{GM\,\textcolor{#b91c1c}{\cancel{m}}}{r_0}=\tfrac12\,\textcolor{#b91c1c}{\cancel{m}}\,v_f^{2}-\frac{GM\,\textcolor{#b91c1c}{\cancel{m}}}{r_f}$$
+
+</div>
+
+<div class="pn w">
+
+<span class="n">4</span>
+
+<div class="why">
+
+Imponemos las condiciones finales: $v_f=0$ anula la cinética y $r_f=\infty$ anula la potencial ($GM/\infty=0$). La velocidad inicial es la de escape.
+
+</div>
+
+$$\tfrac12\,v_{esc}^{2}-\frac{GM}{r_0}=\underbrace{\tfrac12\,v_f^{2}}_{\textcolor{#b91c1c}{0\ (v_f=0)}}-\underbrace{\frac{GM}{r_f}}_{\textcolor{#b91c1c}{0\ (r_f=\infty)}}$$
+
+</div>
+
+<div class="pn">
+
+<span class="n">5</span>
+
+<div class="why">
+
+Pasamos $GM/r_0$ al otro miembro y multiplicamos por 2.
+
+</div>
+
+$$\tfrac12\,v_{esc}^{2}=\frac{GM}{r_0}\ \xrightarrow{\ \times 2\ }\ v_{esc}^{2}=\frac{2GM}{r_0}$$
+
+</div>
+
+<div class="pn">
+
+<span class="n">6</span>
+
+<div class="why">
+
+Raíz cuadrada. Comparando con la deducción anterior, $\sqrt{GM/r_0}$ es justo $v_{orb}$: **para escapar hay que ir un 41 % más rápido que en órbita rasante**.
+
+</div>
+
+$$\textcolor{#1d4ed8}{\boxed{v_{esc}=\sqrt{\frac{2GM}{r_0}}=\sqrt2\,\sqrt{\frac{GM}{r_0}}}}$$
+
+$$\textcolor{#1d4ed8}{\boxed{v_{esc}=\sqrt2\;v_{orb}\approx1{,}4\,v_{orb}}}$$
+
+</div>
+
+</div>
+
+<div class="pb"></div>
+
+### Cambio de órbita
+
+<div class="cg">
+
+**Glosario: fórmulas de partida**
+
+<div class="gl">
+
+<div class="gi">
+
+<span class="gl-l">A</span> $\textcolor{#0a7a3b}{W=\Delta E_M=E_{M_2}-E_{M_1}}$ <span class="t">trabajo para cambiar de órbita</span> <span class="gs">se usa en: paso 1</span>
+
+</div>
+
+<div class="gi">
+
+<span class="gl-l">B</span> $\textcolor{#0a7a3b}{E_M=E_c+E_p}$ <span class="t">energía mecánica</span> <span class="gs">se usa en: paso 2</span>
+
+</div>
+
+<div class="gi">
+
+<span class="gl-l">C</span> $\textcolor{#0a7a3b}{E_c=\tfrac12\,m\,v^2\ ;\ E_p=-\frac{GMm}{r}}$ <span class="t">cinética y potencial</span> <span class="gs">se usa en: paso 3</span>
+
+</div>
+
+<div class="gi">
+
+<span class="gl-l">D</span> $\textcolor{#0a7a3b}{v_{orb}^{2}=\frac{GM}{r}}$ <span class="t">velocidad orbital (deducción 1)</span> <span class="gs">se usa en: paso 4</span>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="leg"><span class="lg">verde</span> fórmula de partida (con su letra) · <span class="lr">rojo</span> lo que se sustituye o se cancela · <span class="lb">azul</span> resultado</div>
+
+<div class="cm">
+
+<div class="pn w">
+
+<span class="n">1</span>
+
+<div class="row">
+
+<div class="sk">
+
+![[pizarra-cambio-orbita.png|170]]
+
+</div>
+
+<div class="rt">
+
+<div class="why">
+
+Pasar de la órbita $r_1$ a la $r_2$ exige un trabajo $W$ que se invierte en **variar la energía mecánica** del satélite.
+
+</div>
+
+$$\underbrace{W=E_{M_2}-E_{M_1}}_{\textcolor{#0a7a3b}{(A)}}$$
+
+</div>
+
+</div>
+
+</div>
+
+<div class="pn w">
+
+<span class="n">2</span>
+
+<div class="why">
+
+Abrimos cada $E_M$ en cinética más potencial.
+
+</div>
+
+$$\underbrace{W=E_{c_2}+E_{p_2}-E_{c_1}-E_{p_1}}_{\textcolor{#0a7a3b}{(B)}}$$
+
+</div>
+
+<div class="pn w">
+
+<span class="n">3</span>
+
+<div class="why">
+
+**Sustituimos** (C) en cada término. Ojo con el signo: restar $E_{p_1}$ negativa suma $\dfrac{GMm}{r_1}$.
+
+</div>
+
+$$W=\tfrac12\,m\,\textcolor{#b91c1c}{v_2^{2}}-\frac{GMm}{r_2}-\tfrac12\,m\,\textcolor{#b91c1c}{v_1^{2}}+\frac{GMm}{r_1}$$
+
+</div>
+
+<div class="pn w">
+
+<span class="n">4</span>
+
+<div class="why">
+
+En cada órbita circular, $v^2$ vale $GM/r$ (D): **sustituimos** $v_2^2$ y $v_1^2$.
+
+</div>
+
+$$W=\tfrac12\,m\,\textcolor{#b91c1c}{\frac{GM}{r_2}}-\frac{GMm}{r_2}-\tfrac12\,m\,\textcolor{#b91c1c}{\frac{GM}{r_1}}+\frac{GMm}{r_1}$$
+
+</div>
+
+<div class="pn">
+
+<span class="n">5</span>
+
+<div class="why">
+
+Agrupamos los términos con el mismo radio: $\left(\tfrac12-1\right)$ con $r_2$ y $\left(-\tfrac12+1\right)$ con $r_1$.
+
+</div>
+
+$$W=\underbrace{-\frac12\,\frac{GMm}{r_2}}_{\textcolor{#0a7a3b}{E_{M_2}}}+\underbrace{\frac12\,\frac{GMm}{r_1}}_{\textcolor{#0a7a3b}{-E_{M_1}}}$$
+
+</div>
+
+<div class="pn">
+
+<span class="n">6</span>
+
+<div class="why">
+
+Sacamos factor común $\dfrac{GMm}{2}$. Cada término es la energía mecánica de una órbita, $E_M=-\dfrac{GMm}{2r}$; si $r_2>r_1$, $W>0$ (hay que aportar energía).
+
+</div>
+
+$$\textcolor{#1d4ed8}{\boxed{W=\frac{GMm}{2}\left(\frac{1}{r_1}-\frac{1}{r_2}\right)}}$$
+
+</div>
+
+</div>
+
 ## Ejercicios PAU
 
 **Cuestiones:** [[Ejercicios - Satélites, órbitas y velocidad de escape#G-2|G-2]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-7|G-7]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-16|G-16]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-20|G-20]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-29|G-29]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-31|G-31]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-34|G-34]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-35|G-35]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-36|G-36]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-45|G-45]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-51|G-51]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-55|G-55]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-65|G-65]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-72|G-72]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-74|G-74]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-81|G-81]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-83|G-83]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-85|G-85]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-89|G-89]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-91|G-91]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-93|G-93]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-95|G-95]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-101|G-101]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-111|G-111]] · [[Ejercicios - Satélites, órbitas y velocidad de escape#G-113bis|G-113bis]]

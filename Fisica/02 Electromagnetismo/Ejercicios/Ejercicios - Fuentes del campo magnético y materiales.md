@@ -2,13 +2,6 @@
 
 ## Ejercicios - Fuentes del campo magnético y materiales
 
-### E-9
-*Cuestión · Jun96*
-
-![[e009.png]]
-
-*Sin solución en el PDF.*
-
 ### E-87
 *Cuestión · Jul 15*
 
@@ -128,3 +121,10 @@
 
 > [!success]- Solución
 > ![[e116-sol.png]]
+
+## Sin solución
+
+### E-9
+*Cuestión · Jun96*
+
+![[e009.png]]

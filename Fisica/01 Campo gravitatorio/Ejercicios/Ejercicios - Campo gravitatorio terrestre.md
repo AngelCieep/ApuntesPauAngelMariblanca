@@ -82,13 +82,6 @@
 > [!success]- Solución
 > ![[g009-sol.png]]
 
-### G-32
-*Problema · Jun02*
-
-![[g032.png]]
-
-*Sin solución en el PDF.*
-
 ### G-108
 *Problema · Jun 2021*
 
@@ -96,3 +89,10 @@
 
 > [!success]- Solución
 > ![[g108-sol.png]]
+
+## Sin solución
+
+### G-32
+*Problema · Jun02*
+
+![[g032.png]]

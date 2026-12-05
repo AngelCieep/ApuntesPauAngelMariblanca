@@ -2,41 +2,6 @@
 
 ## Ejercicios - Campo eléctrico, líneas de campo y dipolo
 
-### E-1
-*Cuestión · Jun94*
-
-![[e001.png]]
-
-*Sin solución en el PDF.*
-
-### E-8
-*Cuestión · Sept95*
-
-![[e008.png]]
-
-*Sin solución en el PDF.*
-
-### E-20
-*Cuestión · Sept98*
-
-![[e020.png]]
-
-*Sin solución en el PDF.*
-
-### E-23
-*Cuestión · Sept99*
-
-![[e023.png]]
-
-*Sin solución en el PDF.*
-
-### E-27
-*Cuestión · Sept00*
-
-![[e027.png]]
-
-*Sin solución en el PDF.*
-
 ### E-75
 *Cuestión · Sept 2012*
 
@@ -276,3 +241,30 @@
 
 > [!success]- Solución
 > ![[e131-sol.png]]
+
+## Sin solución
+
+### E-1
+*Cuestión · Jun94*
+
+![[e001.png]]
+
+### E-8
+*Cuestión · Sept95*
+
+![[e008.png]]
+
+### E-20
+*Cuestión · Sept98*
+
+![[e020.png]]
+
+### E-23
+*Cuestión · Sept99*
+
+![[e023.png]]
+
+### E-27
+*Cuestión · Sept00*
+
+![[e027.png]]

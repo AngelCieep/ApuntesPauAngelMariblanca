@@ -17,7 +17,17 @@ Apuntes de Física (2º de Bachillerato / PAU) organizados como vault de [Obsidi
 │   ├── Conceptos/            ← accesos a conceptos
 │   ├── Problemas/            ← accesos a problemas resueltos
 │   └── Imágenes/
-└── 02 Electromagnetismo/
+├── 02 Electromagnetismo/
+│   └── (misma estructura)
+├── 03 Vibraciones y ondas/
+│   └── (misma estructura)
+├── 04 Óptica/
+│   └── (misma estructura)
+├── 05 Relatividad/
+│   └── (misma estructura)
+├── 06 Física cuántica/
+│   └── (misma estructura)
+└── 07 Física nuclear/
     └── (misma estructura)
 ```
 
@@ -101,22 +111,19 @@ El archivo `.obsidian/snippets/hoja.css` muestra las notas como una hoja, con co
 2. `Ajustes → Editor` → activar la longitud de línea legible.
 3. Leer en modo lectura (`Ctrl+E`).
 
-## Ejercicios PAU
-
-- Cada tema tiene su carpeta `Ejercicios/`, con un archivo `Ejercicios - <bloque>.md` por bloque.
-- Cada ejercicio es un recorte del PDF original (en `Ejercicios/Imágenes/`), con la solución plegada.
-- Numeración del PDF: `G-` gravitatorio, `E-` electromagnetismo. El PDF de gravitatorio repite el 113 (`G-113bis`) y el de electromagnetismo no tiene 83.
-- Cada bloque termina en `## Ejercicios PAU`, con enlaces a sus ejercicios y a los relacionados.
-- La clasificación por bloque es manual y orientativa.
-
 ## Estado
 
 | Contenido | Estado |
 |---|---|
 | Gravitatorio: bloques 01–07 | Hecho |
 | Electromagnetismo: bloques 01–07 | Hecho |
-| Ejercicios PAU por bloque (245) | Hecho |
-| Resúmenes de fórmulas | Pendiente |
+| Vibraciones y ondas: bloques 01–09 | Hecho |
+| Óptica: bloques 01–08 | Hecho |
+| Relatividad: bloques 01–06 | Hecho |
+| Física cuántica: bloques 01–06 | Hecho |
+| Ejercicios PAU con solución (gravitatorio, electromagnetismo, vibraciones y ondas, óptica, relatividad, física cuántica, física nuclear) | Hecho |
+| Física nuclear: bloques 01–07 | Hecho |
+| Resúmenes de fórmulas (se enlazan como PDF, sin convertir) | Pendiente |
 | Revisión de las notas contra los PDF | Pendiente |
 
 En electromagnetismo, muchos esquemas con rótulos se han recortado como imagen; su texto no aparece en el buscador de Obsidian.
@@ -168,6 +175,51 @@ Páginas de `Electromagnetismo.pdf`.
 | 24–26 | "Lorenz" (Lorentz); "Wilhem"; "tiene a dificultar" (tiende) |
 | 25–26 | Al convertir las páginas a imagen no se ve la Δ; en las notas se escribe Δφ/Δt |
 
+Páginas de `MAS y ondas.pdf`.
+
+| Pág. | Errata |
+|---|---|
+| 59 | "con si viaje" (su viaje) |
+| 63 | "las mimas"; "se pude comprobar" |
+| 66 | En los datos del punto D aparece 9,25 cm; el enunciado y la resolución usan 9,15 cm |
+| 67 | "una oda" (onda) |
+| 72 | "pero se el número de nodos" |
+
+Páginas de `OPTICA.pdf`.
+
+| Pág. | Errata |
+|---|---|
+| 9–10 | En la tabla de la solución del ejemplo 4 la experiencia 1 figura con r = 17,5º y n = 1,41; el enunciado dice 17,2º. En las notas se usa 17,2º (n = 1,43); la media sigue siendo 1,44 |
+| 15 y 18–19 | El apartado del prisma aparece dos veces (teoría y ampliación); en la nota se reúne en un solo bloque |
+| 29 | El texto sobre los criterios de signos de las lentes se solapa con el de la potencia en el PDF |
+
+Páginas de `Relatividad.pdf`.
+
+| Pág. | Errata |
+|---|---|
+| 9 | "1 eV = 1,67·10⁻¹⁹ J" y conversiones con 1,67·10⁻¹⁹ en lugar de 1,60·10⁻¹⁹ (también en el ejemplo de la pág. 10: 7,2 MeV en lugar de 7,5 MeV). Se mantiene el texto original |
+| 7 | En el ejemplo de contracción con v = 0,80c el resultado es 35,3·10⁶ km en el PDF; el cálculo exacto da 35,4·10⁶ km |
+
+Páginas de `FisicaCuantica.pdf`.
+
+| Pág. | Errata |
+|---|---|
+| 12–13 | En los ejemplos se usa h = 6,626·10⁻³⁴ J·s en los datos y 6,63·10⁻³⁴ o 6,625·10⁻³⁴ en los cálculos; se mantienen los valores del original |
+| 15 | "cuando menor sea la frecuencia" (cuanto menor) |
+
+Páginas de `FisicaNuclear.pdf`.
+
+| Pág. | Errata |
+|---|---|
+| 2 | Defecto de masa definido como Δm = M(núclido) − [Z·m_p + (A−Z)·m_n] (negativo) y E de enlace con el signo contrario; el ejemplo 1 usa Δm positivo. Se conserva el texto original |
+| 13 | El texto dice T½(¹⁴C) = 5730 años y el ejemplo 3 usa 5570 años |
+| 16 | La reacción global del ciclo CNO lleva un solo ν_e (corresponden dos) |
+| 20 | En la tabla del U-238, Po 218 figura con producto At 218 y Rn 218 con producto Pb 214 (físicamente: Po 218 → Pb 214, At 218 → Bi 214, Rn 218 → Po 214). Se reproduce como en el original |
+| 21 | Premio Nobel de Física "2105" (2015) |
+| 9 | "Nuclear Phisyc" |
+
+En óptica, los ejercicios PAU de espejos esféricos no tienen teoría en `OPTICA.pdf` (solo espejos planos); se agrupan en el bloque 05.
+
 ## Fuentes y créditos
 
 El contenido pertenece a sus autores originales.
@@ -176,4 +228,9 @@ El contenido pertenece a sus autores originales.
 |---|---|---|
 | `Campogravitatorio.pdf` | Felipe Moreno Romero ([escritoscientificos.es](http://www.escritoscientificos.es)); los anexos finales pueden tener otra procedencia | CC BY-NC-SA 3.0 ES (pág. 28) |
 | `Electromagnetismo.pdf` | IES El Clot; procedencia FisQuiWeb | Creative Commons (ver pág. 27) |
+| `MAS y ondas.pdf` | Felipe Moreno Romero ([escritoscientificos.es](http://www.escritoscientificos.es)), 2010 | CC BY-NC-SA 3.0 ES (pág. 76) |
+| `OPTICA.pdf` | IES El Clot (Dto. Física y Química); procedencia FisQuiWeb | No indicada en el PDF; revisar antes de redistribuir |
+| `Relatividad.pdf` | IES El Clot (Dto. Física y Química); procedencia FisQuiWeb | No indicada en el PDF; revisar antes de redistribuir |
+| `FisicaNuclear.pdf` | IES El Clot (Dto. Física y Química); procedencia FisQuiWeb | No indicada en el PDF; revisar antes de redistribuir |
+| `FisicaCuantica.pdf` | IES El Clot (Dto. Física y Química); procedencia FisQuiWeb | No indicada en el PDF; revisar antes de redistribuir |
 | Resúmenes y ejercicios PAU | [www.uv.es/jmarques](http://www.uv.es/jmarques) | Revisar antes de redistribuir |

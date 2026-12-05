@@ -50,13 +50,6 @@
 > [!success]- Solución
 > ![[g099-sol.png]]
 
-### G-105
-*Cuestión · Sept 2020*
-
-![[g105.png]]
-
-*Sin solución en el PDF.*
-
 ### G-107
 *Cuestión · Jun 2021*
 
@@ -64,13 +57,6 @@
 
 > [!success]- Solución
 > ![[g107-sol.png]]
-
-### G-109
-*Cuestión · Jul 2021*
-
-![[g109.png]]
-
-*Sin solución en el PDF.*
 
 ### G-113
 *Cuestión · Jul 2022*
@@ -103,3 +89,15 @@
 
 > [!success]- Solución
 > ![[g047-sol.png]]
+
+## Sin solución
+
+### G-105
+*Cuestión · Sept 2020*
+
+![[g105.png]]
+
+### G-109
+*Cuestión · Jul 2021*
+
+![[g109.png]]

@@ -2,27 +2,6 @@
 
 ## Ejercicios - Inducción electromagnética
 
-### E-2
-*Cuestión · Jun94*
-
-![[e002.png]]
-
-*Sin solución en el PDF.*
-
-### E-7
-*Cuestión · Sept95*
-
-![[e007.png]]
-
-*Sin solución en el PDF.*
-
-### E-17
-*Cuestión · Jun98*
-
-![[e017.png]]
-
-*Sin solución en el PDF.*
-
 ### E-24
 *Cuestión · Sept99*
 
@@ -30,34 +9,6 @@
 
 > [!success]- Solución
 > ![[e024-sol.png]]
-
-### E-33
-*Cuestión · Jun02*
-
-![[e033.png]]
-
-*Sin solución en el PDF.*
-
-### E-34
-*Cuestión · Sept02*
-
-![[e034.png]]
-
-*Sin solución en el PDF.*
-
-### E-49
-*Cuestión · Jun 2006*
-
-![[e049.png]]
-
-*Sin solución en el PDF.*
-
-### E-63
-*Cuestión · Sept 2009*
-
-![[e063.png]]
-
-*Sin solución en el PDF.*
 
 ### E-67
 *Cuestión · Sept 2010*
@@ -131,13 +82,6 @@
 > [!success]- Solución
 > ![[e130-sol.png]]
 
-### E-31
-*Problema · Sept01*
-
-![[e031.png]]
-
-*Sin solución en el PDF.*
-
 ### E-37
 *Problema · Jun 2003*
 
@@ -154,9 +98,49 @@
 > [!success]- Solución
 > ![[e057-sol.png]]
 
+## Sin solución
+
+### E-2
+*Cuestión · Jun94*
+
+![[e002.png]]
+
+### E-7
+*Cuestión · Sept95*
+
+![[e007.png]]
+
+### E-17
+*Cuestión · Jun98*
+
+![[e017.png]]
+
+### E-33
+*Cuestión · Jun02*
+
+![[e033.png]]
+
+### E-34
+*Cuestión · Sept02*
+
+![[e034.png]]
+
+### E-49
+*Cuestión · Jun 2006*
+
+![[e049.png]]
+
+### E-63
+*Cuestión · Sept 2009*
+
+![[e063.png]]
+
+### E-31
+*Problema · Sept01*
+
+![[e031.png]]
+
 ### E-86
 *Problema · Jun 15*
 
 ![[e086.png]]
-
-*Sin solución en el PDF.*
